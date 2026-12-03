@@ -505,7 +505,7 @@ public final class SettingsActivity {
                 String subpageDescription = resolveSubpageDescription(fragmentName);
                 if (subpageDescription != null && !subpageDescription.isEmpty()) {
                     TextView subpageDescView = new TextView(activity);
-                    subpageDescView.setText(subpageDescription);
+                    subpageDescView.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText(subpageDescription));
                     subpageDescView.setTextColor(InstagramPreferenceStyle.TEXT_SECONDARY_GREY);
                     subpageDescView.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f);
                     subpageDescView.setPadding(
