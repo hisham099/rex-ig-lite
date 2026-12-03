@@ -19,6 +19,7 @@ import android.widget.TextView;
 
 import java.util.Locale;
 
+import app.morphe.extension.instagram.utils.IgStr;
 import app.morphe.extension.instagram.patches.devFlags.FlagState;
 import app.morphe.extension.instagram.patches.devFlags.FlagsSharedPref;
 import app.morphe.extension.instagram.patches.devFlags.HookFlags;
