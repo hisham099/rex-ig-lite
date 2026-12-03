@@ -113,6 +113,19 @@ public final class IgStr {
         if (lang == null || !lang.toLowerCase(Locale.ROOT).startsWith("arabic")) return text;
         switch (text) {
             case "InstaRex Settings": return "إعدادات InstaRex";
+            case "4-Tier InstaRex Translator Engine Active": return "محرك الترجمة InstaRex بأربع طبقات نشط";
+            case "English": return "الإنجليزية";
+            case "Arabic": return "العربية";
+            case "Hindi": return "الهندية";
+            case "Turkish": return "التركية";
+            case "Portuguese (Brazil)": return "البرتغالية (البرازيل)";
+            case "Indonesian": return "الإندونيسية";
+            case "Russian": return "الروسية";
+            case "Spanish": return "الإسبانية";
+            case "French": return "الفرنسية";
+            case "German": return "الألمانية";
+            case "Japanese": return "اليابانية";
+            case "Korean": return "الكورية";
             case "Ghost Mode": return "وضع التخفي";
             case "Hide seen, typing, story views, screenshots & live presence": return "إخفاء مشاهدة الرسائل وحالة الكتابة ومشاهدات القصص ولقطات الشاشة وحالة النشاط";
             case "Notification": return "الإشعارات";
