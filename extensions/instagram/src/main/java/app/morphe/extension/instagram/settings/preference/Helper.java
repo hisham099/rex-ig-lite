@@ -32,6 +32,7 @@ import app.morphe.extension.instagram.settings.preference.widgets.NavigationStar
 import app.morphe.extension.instagram.settings.SettingsRestart;
 import app.morphe.extension.instagram.settings.Settings;
 import app.morphe.extension.instagram.theme.MaterialYouTheme;
+import app.morphe.extension.instagram.utils.IgStr;
 import app.morphe.extension.shared.Utils;
 import app.morphe.extension.shared.Logger;
 
@@ -77,8 +78,8 @@ public class Helper {
 
     public Preference switchPreference(String title, String summary, BooleanSetting setting) {
         SwitchPref preference = new SwitchPref(context);
-        preference.setTitle(title);
-        preference.setSummary(summary);
+        preference.setTitle(IgStr.translateUiText(title));
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setKey(setting.key);
         preference.setDefaultValue(setting.defaultValue);
         return preference;
@@ -107,7 +108,7 @@ public class Helper {
                 ? new LikeAnimationPreference(context) : new ListPref(context);
         String key = setting.key;
         preference.setTitle(title);
-        preference.setDialogTitle(title);
+        preference.setDialogTitle(IgStr.translateUiText(title));
         preference.setSummary(summary);
         preference.setKey(key);
         preference.setDefaultValue(setting.defaultValue);
