@@ -393,7 +393,7 @@ public final class SettingsActivity {
             toolbar.addView(toolbarBackBtn, tbBackLp);
 
             titleTextView = new TextView(activity);
-            titleTextView.setText(isRootSettings ? "InstaRex Settings" : displayTitle);
+            titleTextView.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText(isRootSettings ? "InstaRex Settings" : displayTitle));
             int titleTextSize = isRootSettings ? 22 : 22;
             titleTextView.setTextSize(TypedValue.COMPLEX_UNIT_SP, titleTextSize);
             titleTextView.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
