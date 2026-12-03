@@ -158,7 +158,7 @@ public class ScreenBuilder {
     private PreferenceCategory addCategory(String title) {
         CategoryPref preferenceCategory = new CategoryPref(context);
         preferenceCategory.setFirstCategory(screen.getPreferenceCount() == 0);
-        preferenceCategory.setTitle(title);
+        preferenceCategory.setTitle(app.morphe.extension.instagram.utils.IgStr.translateUiText(title));
         screen.addPreference(preferenceCategory);
         return preferenceCategory;
     }
