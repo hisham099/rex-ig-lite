@@ -720,12 +720,12 @@ public final class RexDialogs {
                         return;
                     } catch (Throwable ignored) {}
                 }
-                Utils.showToastShort("4-Tier InstaRex Translator Engine Active (" + SharedPref.getStringPref(Settings.TRANSLATOR_LANGUAGE) + ")");
+                Utils.showToastShort(app.morphe.extension.instagram.utils.IgStr.translateUiText("4-Tier InstaRex Translator Engine Active") + " (" + SharedPref.getStringPref(Settings.TRANSLATOR_LANGUAGE) + ")");
             });
             footer.addView(translatorsBtn, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
 
             TextView cancelBtn = new TextView(hostCtx);
-            cancelBtn.setText("Cancel");
+            cancelBtn.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText("Cancel"));
             cancelBtn.setTextColor(InstagramPreferenceStyle.accentColor());
             cancelBtn.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14.5f);
             cancelBtn.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
