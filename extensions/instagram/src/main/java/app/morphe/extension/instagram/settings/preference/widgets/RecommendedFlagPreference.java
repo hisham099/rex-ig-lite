@@ -49,8 +49,8 @@ public final class RecommendedFlagPreference extends Preference {
         super(context);
         this.setting = setting;
         this.iconName = resolveSemanticIcon(title, summary);
-        setTitle(title);
-        setSummary(summary);
+        setTitle(IgStr.translateUiText(title));
+        setSummary(IgStr.translateUiText(summary));
         setKey(setting.key);
         setPersistent(false);
     }
@@ -178,7 +178,7 @@ public final class RecommendedFlagPreference extends Preference {
 
         TextView stateBadge = view.findViewWithTag(TAG_FLAG_BADGE);
         if (stateBadge != null) {
-            stateBadge.setText(isDefault ? "Default" : (isEnable ? "Enabled" : "Disabled"));
+            stateBadge.setText(IgStr.translateUiText(isDefault ? "Default" : (isEnable ? "Enabled" : "Disabled")));
             int fgColor = isDefault
                     ? InstagramPreferenceStyle.secondaryTextColor()
                     : (isEnable ? InstagramPreferenceStyle.activeSwitchColor() : InstagramPreferenceStyle.DESTRUCTIVE_RED);
@@ -245,7 +245,7 @@ public final class RecommendedFlagPreference extends Preference {
 
             TextView resetChip = new TextView(ctx);
             resetChip.setTag(TAG_FLAG_RESET);
-            resetChip.setText("Reset");
+            resetChip.setText(IgStr.translateUiText("Reset"));
             resetChip.setTextColor(InstagramPreferenceStyle.accentColor());
             resetChip.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f);
             resetChip.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
