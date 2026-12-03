@@ -66,3 +66,6 @@ Licensed under [GPL-3.0-or-later](LICENSE) with the additional attribution terms
 ### Arabic Localization
 
 Includes Arabic (`ar-rSA`) translations for the Rex Instagram patch settings interface.
+
+
+Arabic settings localization coverage expanded for the Quick Access sheet and feature subpages.
