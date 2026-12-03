@@ -1115,7 +1115,7 @@ public final class RexDialogs {
             sheet.setBackground(bg);
 
             TextView header = new TextView(hostCtx);
-            header.setText("Quick Access");
+            header.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText("Quick Access"));
             header.setTextColor(TEXT_PRIMARY);
             header.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f);
             header.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
@@ -1240,7 +1240,7 @@ public final class RexDialogs {
 
     private static void addQuickAccessSectionHeader(Context context, LinearLayout parent, String text) {
         TextView label = new TextView(context);
-        label.setText(text);
+        label.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText(text));
         label.setTextColor(InstagramPreferenceStyle.accentColor());
         label.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f);
         label.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
@@ -1292,7 +1292,7 @@ public final class RexDialogs {
         row.addView(icon, iLp);
 
         TextView text = new TextView(context);
-        text.setText(label);
+        text.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText(label));
         text.setTextColor(TEXT_PRIMARY);
         text.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f);
         text.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
