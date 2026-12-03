@@ -591,7 +591,6 @@ public final class IgStr {
             case "Render selected Emoji font across Feed, Reels, Stories, Comments & DMs": return "عرض خط الرموز التعبيرية المحدد في الخلاصة وريلز والقصص والتعليقات والرسائل";
             case "Choose Emoji Pack": return "اختيار حزمة الرموز التعبيرية";
             case "Import Custom Emoji Font (.ttf / .otf)": return "استيراد خط رموز تعبيرية مخصص (.ttf / .otf)";
-            case "Import a local AppleColorEmoji / NotoColorEmoji .ttf file with glyph validation": return "استيراد ملف AppleColorEmoji أو NotoColorEmoji محلي بصيغة TTF مع التحقق من الرموز";
             case "Turn on all curated Boolean experiment flags in one tap": return "تفعيل جميع خيارات التجارب المنطقية المنتقاة بنقرة واحدة";
             case "Reset All Flags to Default": return "إعادة جميع الخيارات إلى الوضع الافتراضي";
             case "Clear all Boolean and Numeric flag overrides back to Default": return "إعادة جميع تعديلات الخيارات المنطقية والرقمية إلى الوضع الافتراضي";
