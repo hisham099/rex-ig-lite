@@ -392,8 +392,106 @@ public final class L10n {
     }
 
     /** The phone's first choice decides: a pseudo-locale second in the list is never reached. */
+
+    /** Arabic strings for InstaRex's own settings UI. */
+    private static String arabic(String english) {
+        switch (english) {
+            case "Version %1$s for Instagram %2$s": return "الإصدار %1$s لإنستغرام %2$s";
+            case "Privacy": return "الخصوصية";
+            case "Content": return "المحتوى";
+            case "Media and storage": return "الوسائط والتخزين";
+            case "Look": return "المظهر";
+            case "App": return "التطبيق";
+            case "Ghost mode": return "وضع التخفي";
+            case "Ghost Mode": return "وضع التخفي";
+            case "Notification": return "الإشعارات";
+            case "Gestures": return "الإيماءات";
+            case "Feed and Stories": return "الخلاصة والقصص";
+            case "Ads and privacy": return "الإعلانات والخصوصية";
+            case "Hide ads": return "إخفاء الإعلانات";
+            case "Hide Instagram Plus prompts": return "إخفاء عروض إنستغرام بلس";
+            case "Sanitize sharing links": return "تنظيف روابط المشاركة";
+            case "Open links in external browser": return "فتح الروابط في متصفح خارجي";
+            case "Spoof location": return "تغيير الموقع الظاهري";
+            case "App-only proxy": return "وكيل للتطبيق فقط";
+            case "Skip the contacts and location popups": return "تخطي نوافذ جهات الاتصال والموقع";
+            case "Skip the ad data reminder": return "تخطي تذكير بيانات الإعلانات";
+            case "Keep photo locations from Instagram": return "منع إنستغرام من معرفة مواقع الصور";
+            case "Hide ads and share less with Instagram.": return "إخفاء الإعلانات وتقليل مشاركة بياناتك مع إنستغرام.";
+            case "Hide seen, typing, story views, screenshots & live presence": return "إخفاء مشاهدة الرسائل والكتابة والقصص ولقطات الشاشة وحالة النشاط";
+            case "DND Mode, Push Notification Center & hidden chat mute": return "وضع عدم الإزعاج ومركز إشعارات الدفع وكتم المحادثات المخفية";
+            case "Double-tap like controls, swipe navigation, long-press options & zoom": return "التحكم بالإعجاب بالنقر المزدوج والتنقل بالسحب وخيارات الضغط المطوّل والتكبير";
+            case "Video & Story playback, 60fps high quality": return "تشغيل الفيديو والقصص بجودة عالية ومعدل 60 إطارًا في الثانية";
+            case "Ghost mode partly changed. Check xboyrex settings.": return "تم تغيير بعض خيارات وضع التخفي. تحقق من إعدادات xboyrex.";
+            case "Ghost mode is on, and so is each of its switches.": return "وضع التخفي مفعّل وجميع مفاتيحه مفعّلة.";
+            case "Ghost mode is off, and so is each of its switches.": return "وضع التخفي متوقف وجميع مفاتيحه متوقفة.";
+            case "Takes Instagram's offers to try Plus out of chats, stories and menus. Nothing that comes with Plus is turned on.": return "يزيل عروض تجربة بلس من المحادثات والقصص والقوائم. ولا يفعّل أي ميزة من ميزات بلس.";
+            case "Hides sponsored posts, reels, stories and the ad in comments. No empty gap is left where an ad would have been.": return "يخفي المنشورات والمقاطع والقصص الدعائية والإعلانات في التعليقات، دون ترك فراغ مكان الإعلان.";
+            case "Removes tracking tags from links you copy or share, and opens bio links without Instagram's click tracker. The link still opens the same post, reel or profile.": return "يزيل رموز التتبع من الروابط التي تنسخها أو تشاركها، ويفتح روابط النبذة دون متعقب نقرات إنستغرام. ويظل الرابط يفتح المنشور أو المقطع أو الملف الشخصي نفسه.";
+            case "Web links you tap open in your usual browser, without Instagram's click tracker. Ads and Meta's own sites (Instagram, Facebook, Messenger, Threads) still open in the app.": return "تُفتح روابط الويب في متصفحك المعتاد دون متعقب نقرات إنستغرام. وتظل الإعلانات ومواقع Meta (إنستغرام وفيسبوك وماسنجر وثريدز) تفتح داخل التطبيق.";
+            case "Tells Instagram your phone is at the place set below, for the location sticker, nearby places and maps. Photos keep their own places.": return "يُظهر لإنستغرام أن هاتفك موجود في الموقع المحدد أدناه، لاستخدامه في ملصق الموقع والأماكن القريبة والخرائط. وتحتفظ الصور بمواقعها الأصلية.";
+            case "Sends Instagram through the HTTP proxy set below. Other apps and your phone's own settings aren't changed.": return "يمرر اتصال إنستغرام عبر وكيل HTTP المحدد أدناه، دون تغيير إعدادات الهاتف أو التطبيقات الأخرى.";
+            case "The screens asking you to sync your contacts and turn on location services stop opening each time Instagram starts. Nothing else is skipped.": return "يمنع ظهور الشاشات التي تطلب مزامنة جهات الاتصال وتفعيل خدمات الموقع عند كل تشغيل لإنستغرام. ولا يتم تخطي أي شيء آخر.";
+            case "Instagram's reminder to review whether it can process your data for ads stops opening by itself. Your ad choice doesn't change, and nothing is answered for you.": return "يمنع ظهور تذكير إنستغرام بمراجعة استخدام بياناتك للإعلانات تلقائيًا. ولا يغيّر اختيارك الإعلاني أو يجيب نيابةً عنك.";
+            case "Instagram can't read where the photos and videos in your gallery were taken.": return "يمنع إنستغرام من معرفة المواقع التي التُقطت فيها الصور ومقاطع الفيديو في معرضك.";
+            case "Quick Access": return "الوصول السريع";
+            case "Settings": return "الإعدادات";
+            case "Features": return "الميزات";
+            case "Developer Options": return "خيارات المطوّر";
+            case "Restart App": return "إعادة تشغيل التطبيق";
+            case "Activity & Watch History": return "سجل النشاط والمشاهدة";
+            case "Saved Copies (Bios, Captions & Profiles)": return "النسخ المحفوظة (النُبذ والتعليقات والملفات الشخصية)";
+            case "Deleted Messages": return "الرسائل المحذوفة";
+            case "Long Video Splitter": return "تقسيم مقاطع الفيديو الطويلة";
+            case "Color Mode (Rex Cyan AMOLED)": return "وضع الألوان (Rex Cyan AMOLED)";
+            case "Apply InstaRex Pro Config V6": return "تطبيق إعداد InstaRex Pro V6";
+            case "Ghost Mode: (Disabled)": return "وضع التخفي: (معطّل)";
+            case "DND Mode: (Disabled)": return "وضع عدم الإزعاج: (معطّل)";
+            case "Select Language": return "اختيار اللغة";
+            case "Cancel": return "إلغاء";
+            case "Translators": return "المترجمون";
+            case "Hide Suggested Content": return "إخفاء المحتوى المقترح";
+            case "Link Sanitizer": return "تنظيف الروابط";
+            case "App Lock": return "قفل التطبيق";
+            case "Disabled": return "معطّل";
+            case "Enabled": return "مفعّل";
+            case "On": return "تشغيل";
+            case "Off": return "إيقاف";
+            case "Save": return "حفظ";
+            case "Reset": return "إعادة ضبط";
+            case "Search": return "بحث";
+            case "Done": return "تم";
+            case "Back": return "رجوع";
+            case "About": return "حول";
+            case "Downloads": return "التنزيلات";
+            case "Messages": return "الرسائل";
+            case "Comments": return "التعليقات";
+            case "Stories": return "القصص";
+            case "Reels": return "ريلز";
+            case "Playback": return "التشغيل";
+            case "Profiles": return "الملفات الشخصية";
+            case "Sharing": return "المشاركة";
+            case "Storage": return "التخزين";
+            case "Updates": return "التحديثات";
+            case "Backup": return "النسخ الاحتياطي";
+            case "Battery": return "البطارية";
+            case "Explore": return "استكشاف";
+            case "Feed": return "الخلاصة";
+            case "Layout": return "التخطيط";
+            case "Notifications": return "الإشعارات";
+            case "Pause": return "إيقاف مؤقت";
+            case "Viewing history": return "سجل المشاهدة";
+            case "Tab bar": return "شريط علامات التبويب";
+            default: return null;
+        }
+    }
+
     private static String lookUp(List<String> tags, String english) {
         String first = tags.get(0);
+        if (first.equals("ar") || first.startsWith("ar-r")) {
+            String translated = arabic(english);
+            if (translated != null) return translated;
+        }
         if (pseudo(first)) return pseudolocalize(first, english);
         return rowOrKey(tableFor(tags).translations, english);
     }
