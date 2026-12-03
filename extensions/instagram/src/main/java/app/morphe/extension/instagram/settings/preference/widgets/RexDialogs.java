@@ -1151,14 +1151,14 @@ public final class RexDialogs {
             addGroupedToggleMenuRow(hostCtx, featuresCard, "ghost", "Ghost Mode", ghostOn, true, (iconView, labelView) -> {
                 boolean next = !Pref.getTurnOnAllGhostModes();
                 Pref.setTurnOnAllGhostModes(next);
-                labelView.setText("Ghost Mode: (" + (next ? "Enabled" : "Disabled") + ")");
+                labelView.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText("Ghost Mode") + ": (" + app.morphe.extension.instagram.utils.IgStr.translateUiText(next ? "Enabled" : "Disabled") + ")");
                 RexIcon.bindOrAnimateState(iconView, "ghost", next, TEXT_PRIMARY, ACTIVE_TEAL, 22, true);
                 Utils.showToastShort("Ghost Mode: " + (next ? "Enabled" : "Disabled"));
             });
             addGroupedToggleMenuRow(hostCtx, featuresCard, "bell-off", "DND Mode", dndOn, true, (iconView, labelView) -> {
                 boolean next = !Boolean.TRUE.equals(SharedPref.getBooleanPref(Settings.DND_MODE_ENABLED));
                 SharedPref.setBooleanPref(Settings.DND_MODE_ENABLED.key, next);
-                labelView.setText("DND Mode: (" + (next ? "Enabled" : "Disabled") + ")");
+                labelView.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText("DND Mode") + ": (" + app.morphe.extension.instagram.utils.IgStr.translateUiText(next ? "Enabled" : "Disabled") + ")");
                 RexIcon.bindOrAnimateState(iconView, "bell-off", next, TEXT_PRIMARY, ACTIVE_TEAL, 22, true);
                 Utils.showToastShort("DND Mode: " + (next ? "Enabled" : "Disabled"));
             });
@@ -1355,7 +1355,7 @@ public final class RexDialogs {
         row.addView(icon, iLp);
 
         final TextView text = new TextView(context);
-        text.setText(baseLabel + ": (" + (initialActive ? "Enabled" : "Disabled") + ")");
+        text.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText(baseLabel) + ": (" + app.morphe.extension.instagram.utils.IgStr.translateUiText(initialActive ? "Enabled" : "Disabled") + ")");
         text.setTextColor(TEXT_PRIMARY);
         text.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f);
         text.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
