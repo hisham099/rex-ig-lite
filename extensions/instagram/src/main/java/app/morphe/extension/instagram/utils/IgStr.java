@@ -630,6 +630,25 @@ public final class IgStr {
             case " (6 Curated AMOLED & Glass Modes)": return " (6 أوضاع AMOLED وزجاجية منتقاة)";
             case " (Default, System Default, iOS San Francisco, Custom .ttf/.otf)": return " (الافتراضي، خط النظام، iOS San Francisco، مخصص .ttf/.otf)";
             case " (250 MB, 500 MB, 1 GB, 2 GB, 3 GB, 5 GB, Custom)": return " (250 ميجابايت، 500 ميجابايت، 1 جيجابايت، 2 جيجابايت، 3 جيجابايت، 5 جيجابايت، مخصص)";
+            case "Custom Share Domain": return "نطاق المشاركة المخصص";
+            case "Feed": return "الخلاصة";
+            case "Story": return "القصة";
+            case "Theme & Visual Appearance": return "السمة والمظهر المرئي";
+            case "Creative Fonts for DMs": return "خطوط إبداعية للرسائل المباشرة";
+            case "Send stylish Unicode font styles inside Direct Messages": return "إرسال نصوص مزخرفة باستخدام أنماط Unicode داخل الرسائل المباشرة";
+            case "App Cache Cleaner & Auto-Limit": return "منظف ذاكرة التطبيق والحد التلقائي";
+            case "Initial Features (72 Experimental Flags)": return "الميزات الأولية (72 خيارًا تجريبيًا)";
+            case "Browse all 72 verified Instagram experimental flags across 10 categories with safe presets": return "استعراض جميع خيارات إنستغرام التجريبية الـ72 الموثقة ضمن 10 فئات مع إعدادات آمنة مسبقة";
+            case "SYSTEM 1 — APP FONT (UI TYPOGRAPHY)": return "النظام 1 — خط التطبيق (خطوط الواجهة)";
+            case "SYSTEM 2 — STORY FONTS (STORY & REEL TEXT)": return "النظام 2 — خطوط القصص (نصوص القصص وريلز)";
+            case "Browse XBOYREX Story Font Pack": return "استعراض حزمة خطوط القصص XBOYREX";
+            case "Preview individual Story Fonts, toggle specific fonts, or Select All / Deselect All": return "معاينة خطوط القصص، وتفعيل خطوط محددة، أو تحديد الكل / إلغاء تحديد الكل";
+            case "SYSTEM 3 — EMOJI REPLACEMENT": return "النظام 3 — استبدال الرموز التعبيرية";
+            case "FLAG CONTROLS & PRESETS": return "عناصر التحكم في الخيارات والإعدادات المسبقة";
+            case "BOOLEAN EXPERIMENT FLAGS": return "خيارات التجارب المنطقية";
+            case "NUMERIC & QUALITY OVERRIDES": return "تعديلات القيم الرقمية والجودة";
+            case "SEARCH, FILTER & PRESETS (72 FLAGS)": return "البحث والتصفية والإعدادات المسبقة (72 خيارًا)";
+            case " (System, iOS 17.4/18.4/26.4, JoyPixels, Twemoji, Custom)": return " (النظام، iOS 17.4/18.4/26.4، JoyPixels، Twemoji، مخصص)";
             default: return text;
         }
     }
