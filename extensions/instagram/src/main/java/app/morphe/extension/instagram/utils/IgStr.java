@@ -101,6 +101,58 @@ public final class IgStr {
         return ctx;
     }
 
+
+    /**
+     * Localizes hard-coded InstaRex settings labels. The legacy settings screen builds
+     * its cards from Java strings rather than Android string resources, so IgStr.str()
+     * cannot resolve them. Keep the original text for every language except Arabic.
+     */
+    public static String translateUiText(String text) {
+        if (text == null || text.isEmpty()) return text;
+        String lang = getAppUiLanguageName();
+        if (lang == null || !lang.toLowerCase(Locale.ROOT).startsWith("arabic")) return text;
+        switch (text) {
+            case "InstaRex Settings": return "إعدادات InstaRex";
+            case "Ghost Mode": return "وضع التخفي";
+            case "Hide seen, typing, story views, screenshots & live presence": return "إخفاء مشاهدة الرسائل وحالة الكتابة ومشاهدات القصص ولقطات الشاشة وحالة النشاط";
+            case "Notification": return "الإشعارات";
+            case "DND Mode, Push Notification Center & hidden chat mute": return "وضع عدم الإزعاج ومركز إشعارات الدفع وكتم المحادثات المخفية";
+            case "Privacy": return "الخصوصية";
+            case "Disable Ads, Hide Suggested Content, Link Sanitizer & App Lock": return "تعطيل الإعلانات وإخفاء المحتوى المقترح وتنظيف الروابط وقفل التطبيق";
+            case "Gestures": return "الإيماءات";
+            case "Double-tap like controls, swipe navigation, long-press options & zoom": return "التحكم بالإعجاب بالنقر المزدوج والتنقل بالسحب وخيارات الضغط المطوّل والتكبير";
+            case "Feed and Stories": return "الخلاصة والقصص";
+            case "Video & Story playback, 60fps high quality upload, Story Likes History & Mentions": return "تشغيل الفيديو والقصص ورفع بجودة عالية 60 إطارًا في الثانية وسجل إعجابات القصص والإشارات";
+            case "UI Tweaks": return "تخصيص الواجهة";
+            case "AMOLED Theme, Custom Fonts, Chat Background, Navigation & Action Bar": return "سمة AMOLED والخطوط المخصصة وخلفية المحادثات والتنقل وشريط الإجراءات";
+            case "Focus Mode": return "وضع التركيز";
+            case "Timed Focus Lock & Distraction-Free Controls (Stories, Reels, Explore, Comments)": return "قفل تركيز بوقت محدد والتحكم في إخفاء المشتتات (القصص والريلز والاستكشاف والتعليقات)";
+            case "Miscellaneous": return "متفرقات";
+            case "Deleted Messages Vault, Saved Profiles/Captions/Bios, Follow-Back Badge & Video Splitter": return "خزنة الرسائل المحذوفة والملفات الشخصية والتعليقات والنبذات المحفوظة وشارة متابعة بالمثل وتقسيم الفيديو";
+            case "Downloads": return "التنزيلات";
+            case "Zero-Prompt Direct Download, DASH 4K/1080p Muxer, Audio MP3 & Folder by Username": return "تنزيل مباشر دون مطالبات ودمج DASH بدقة 4K/1080p وصوت MP3 ومجلد حسب اسم المستخدم";
+            case "Initial Features": return "الميزات التجريبية";
+            case "72 verified Instagram experimental flags across 10 categories (Media, Reels, Stories, DM, Profiles, UI & Notes)": return "72 خيارًا تجريبيًا موثقًا في إنستغرام ضمن 10 فئات (الوسائط والريلز والقصص والرسائل والملفات الشخصية والواجهة والملاحظات)";
+            case "App Cache Cleaner": return "منظف ذاكرة التطبيق";
+            case "Developer Options": return "خيارات المطوّر";
+            case "MetaConfig Overrides, Recommended Flags, Experiment Mappings & Signature Spoof": return "تجاوزات MetaConfig والخيارات الموصى بها وملفات مطابقة التجارب وانتحال التوقيع";
+            case "View Blocked Profiles Secretly": return "عرض الملفات الشخصية المحظورة سرًا";
+            case "Inspect profiles and bios of blocked or restricted accounts without unblocking": return "استعراض الملفات الشخصية والنبذات للحسابات المحظورة أو المقيّدة دون إلغاء الحظر";
+            case "Info": return "معلومات";
+            case "About InstaRex": return "حول InstaRex";
+            case "by xboyrex • About, Updates (.mpp / OTA), Changelogs & Backup/Restore": return "بواسطة xboyrex • نبذة وتحديثات (.mpp / OTA) وسجل التغييرات والنسخ الاحتياطي والاستعادة";
+            case "Cancel": return "إلغاء";
+            case "Select Language": return "اختيار اللغة";
+            case "Translators": return "المترجمون";
+            case "Quick Access": return "الوصول السريع";
+            case "SETTINGS": return "الإعدادات";
+            case "FEATURES": return "الميزات";
+            case "Restart App": return "إعادة تشغيل التطبيق";
+            case "Developer Options": return "خيارات المطوّر";
+            default: return text;
+        }
+    }
+
     public static String str(String name) {
         try {
             Context ctx = localizedContext();
