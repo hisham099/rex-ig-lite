@@ -61,3 +61,8 @@ Minimal, high-control [Rex IG Lite](https://github.com/xboyrex/rex-ig-lite) Morp
 ### License
 
 Licensed under [GPL-3.0-or-later](LICENSE) with the additional attribution terms in [NOTICE](NOTICE).
+
+
+### Arabic Localization
+
+Includes Arabic (`ar-rSA`) translations for the Rex Instagram patch settings interface.
