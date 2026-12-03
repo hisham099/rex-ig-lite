@@ -107,9 +107,9 @@ public class Helper {
         ListPref preference = setting == Settings.CHANGE_LIKE_ANIMATION
                 ? new LikeAnimationPreference(context) : new ListPref(context);
         String key = setting.key;
-        preference.setTitle(title);
+        preference.setTitle(IgStr.translateUiText(title));
         preference.setDialogTitle(IgStr.translateUiText(title));
-        preference.setSummary(summary);
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setKey(key);
         preference.setDefaultValue(setting.defaultValue);
         return preference;
@@ -117,8 +117,8 @@ public class Helper {
 
     public ButtonPref buttonPreference(String title, String summary, String setting) {
         ButtonPref preference = new ButtonPref(context);
-        preference.setTitle(title);
-        preference.setSummary(summary);
+        preference.setTitle(IgStr.translateUiText(title));
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setKey(setting);
         return preference;
     }
@@ -133,8 +133,8 @@ public class Helper {
         NavigationBarPreference preference = new NavigationBarPreference(context);
         preference.setPersistent(false);
         preference.setKey("rex_navigation_tabs");
-        preference.setTitle(title);
-        preference.setSummary(summary);
+        preference.setTitle(IgStr.translateUiText(title));
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setSingleLineTitle(false);
         return preference;
     }
@@ -142,18 +142,18 @@ public class Helper {
     public Preference navigationStartupPreference(String title, String summary) {
         NavigationStartupPreference preference = new NavigationStartupPreference(context);
         preference.setKey("rex_navigation_startup_tab");
-        preference.setTitle(title);
-        preference.setDialogTitle(title);
-        preference.setSummary(summary);
+        preference.setTitle(IgStr.translateUiText(title));
+        preference.setDialogTitle(IgStr.translateUiText(title));
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setSingleLineTitle(false);
         return preference;
     }
 
     public Preference editTextPreference(String title, String summary, StringSetting setting) {
         EditTextPref preference = new EditTextPref(context);
-        preference.setTitle(title);
-        preference.setDialogTitle(title);
-        preference.setSummary(summary);
+        preference.setTitle(IgStr.translateUiText(title));
+        preference.setDialogTitle(IgStr.translateUiText(title));
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setKey(setting.key);
         preference.setDefaultValue(setting.defaultValue);
         return preference;
@@ -171,9 +171,9 @@ public class Helper {
             StringSetting setting
     ) {
         DownloadFileNameTemplatePref preference = new DownloadFileNameTemplatePref(context);
-        preference.setTitle(title);
-        preference.setDialogTitle(title);
-        preference.setSummary(summary);
+        preference.setTitle(IgStr.translateUiText(title));
+        preference.setDialogTitle(IgStr.translateUiText(title));
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setKey(setting.key);
         preference.setDefaultValue(setting.defaultValue);
         return preference;
@@ -182,9 +182,9 @@ public class Helper {
     public Preference multiSelectListPref(String title, String summary, StringSetting setting) {
         MultiSelectListPref preference = new MultiSelectListPref(context);
         String key = setting.key;
-        preference.setTitle(title);
-        preference.setDialogTitle(title);
-        preference.setSummary(summary);
+        preference.setTitle(IgStr.translateUiText(title));
+        preference.setDialogTitle(IgStr.translateUiText(title));
+        preference.setSummary(IgStr.translateUiText(summary));
         preference.setKey(key);
         preference.setInitialValue(key);
         return preference;
