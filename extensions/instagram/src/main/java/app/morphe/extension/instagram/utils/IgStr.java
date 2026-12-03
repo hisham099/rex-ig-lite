@@ -290,7 +290,6 @@ public final class IgStr {
             case "Backup & Restore": return "النسخ الاحتياطي والاستعادة";
             case "Import": return "استيراد";
             case "Export": return "تصدير";
-            case "Restart InstaRex Now": return "إعادة تشغيل InstaRex الآن";
             case "Conflicting": return "متعارض";
             case "Experimental": return "تجريبي";
             case "Unsupported": return "غير مدعوم";
@@ -370,7 +369,6 @@ public final class IgStr {
             case "Restart InstaRex now to activate these MobileConfig and runtime overrides?": return "هل تريد إعادة تشغيل InstaRex الآن لتفعيل تعديلات MobileConfig والميزات؟";
             case "Initial Features Preset Applied": return "تم تطبيق إعدادات الميزات الأولية";
             case "Preset failed — rolled back safely": return "فشل تطبيق الإعدادات المسبقة وتم التراجع عنها بأمان";
-            case "Reset All Initial Features to Default": return "إعادة جميع الميزات الأولية إلى الوضع الافتراضي";
             case "Enable All Recommended Flags": return "تفعيل جميع الخيارات الموصى بها";
             case "Recommended Flags Applied": return "تم تطبيق الخيارات الموصى بها";
             case "Flags Reset to Default": return "تمت إعادة الخيارات إلى الوضع الافتراضي";
