@@ -56,8 +56,8 @@ public final class InitialFeaturePreference extends Preference {
         super(context);
         this.entry = entry;
         this.iconName = resolveIconForCategory(entry.category, entry.title);
-        setTitle("#" + entry.index + " • " + entry.title);
-        setSummary(buildRichSummary(entry));
+        setTitle("#" + entry.index + " • " + IgStr.translateUiText(entry.title));
+        setSummary(IgStr.translateUiText(buildRichSummary(entry)));
         setKey(entry.id);
         setPersistent(false);
     }
@@ -134,7 +134,7 @@ public final class InitialFeaturePreference extends Preference {
             LinearLayout sheet = RexDialogs.createDialogSheet(hostCtx, iconName, entry.title);
 
             TextView meta = new TextView(hostCtx);
-            meta.setText(buildRichSummary(entry));
+            meta.setText(IgStr.translateUiText(buildRichSummary(entry)));
             meta.setTextColor(RexDialogs.TEXT_SECONDARY);
             meta.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f);
             meta.setPadding(RexVectorIcons.dp(hostCtx, 4), 0, RexVectorIcons.dp(hostCtx, 4), RexVectorIcons.dp(hostCtx, 12));
@@ -142,7 +142,7 @@ public final class InitialFeaturePreference extends Preference {
 
             if (entry.isEnum() && !entry.enumOptions.isEmpty()) {
                 TextView hdr = new TextView(hostCtx);
-                hdr.setText("SELECT VARIANT / FORMAT");
+                hdr.setText(IgStr.translateUiText("SELECT VARIANT / FORMAT"));
                 hdr.setTextColor(InstagramPreferenceStyle.accentColor());
                 hdr.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f);
                 hdr.setTypeface(Typeface.DEFAULT_BOLD);
@@ -171,7 +171,7 @@ public final class InitialFeaturePreference extends Preference {
 
             if (!entry.subFlags.isEmpty()) {
                 TextView subHdr = new TextView(hostCtx);
-                subHdr.setText("SUB-FLAGS & PARAMETERS (" + entry.subFlags.size() + ")");
+                subHdr.setText(IgStr.translateUiText("SUB-FLAGS & PARAMETERS") + " (" + entry.subFlags.size() + ")");
                 subHdr.setTextColor(InstagramPreferenceStyle.accentColor());
                 subHdr.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f);
                 subHdr.setTypeface(Typeface.DEFAULT_BOLD);
@@ -191,7 +191,7 @@ public final class InitialFeaturePreference extends Preference {
                     subRow.setBackground(bg);
 
                     TextView lbl = new TextView(hostCtx);
-                    lbl.setText(sub.name);
+                    lbl.setText(IgStr.translateUiText(sub.name));
                     lbl.setTextColor(Color.WHITE);
                     lbl.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f);
                     subRow.addView(lbl, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
@@ -207,7 +207,7 @@ public final class InitialFeaturePreference extends Preference {
                         subRow.addView(numIn, new LinearLayout.LayoutParams(w, ViewGroup.LayoutParams.WRAP_CONTENT));
 
                         TextView saveNum = new TextView(hostCtx);
-                        saveNum.setText("Save");
+                        saveNum.setText(IgStr.translateUiText("Save"));
                         saveNum.setTextColor(InstagramPreferenceStyle.activeSwitchColor());
                         saveNum.setTypeface(Typeface.DEFAULT_BOLD);
                         saveNum.setPadding(RexVectorIcons.dp(hostCtx, 10), 0, RexVectorIcons.dp(hostCtx, 4), 0);
@@ -253,7 +253,7 @@ public final class InitialFeaturePreference extends Preference {
 
     private static void updateSubFlagPill(Context ctx, TextView pill, String state) {
         boolean on = FlagState.ENABLE.toString().equalsIgnoreCase(state) || "true".equalsIgnoreCase(state);
-        pill.setText(on ? "Enabled" : "Disabled");
+        pill.setText(IgStr.translateUiText(on ? "Enabled" : "Disabled"));
         int color = on ? InstagramPreferenceStyle.activeSwitchColor() : InstagramPreferenceStyle.DESTRUCTIVE_RED;
         pill.setTextColor(color);
         pill.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f);
@@ -300,7 +300,7 @@ public final class InitialFeaturePreference extends Preference {
             String label = entry.isEnum()
                     ? ("Variant: " + cur)
                     : (isDefault ? ("Default (Rec: " + entry.recommendedValue + ")") : (isEnable ? "Enabled" : "Disabled"));
-            stateBadge.setText(label);
+            stateBadge.setText(IgStr.translateUiText(label));
             int fg = isDefault
                     ? InstagramPreferenceStyle.secondaryTextColor()
                     : (isDisable ? InstagramPreferenceStyle.DESTRUCTIVE_RED : InstagramPreferenceStyle.activeSwitchColor());
@@ -309,7 +309,7 @@ public final class InitialFeaturePreference extends Preference {
 
         TextView supportBadge = view.findViewWithTag(TAG_SUPPORT_BADGE);
         if (supportBadge != null) {
-            supportBadge.setText(entry.supportStatus);
+            supportBadge.setText(IgStr.translateUiText(entry.supportStatus));
             int sColor = "Supported".equalsIgnoreCase(entry.supportStatus)
                     ? InstagramPreferenceStyle.SUCCESS_GREEN
                     : ("Unsupported".equalsIgnoreCase(entry.supportStatus)
@@ -437,7 +437,7 @@ public final class InitialFeaturePreference extends Preference {
             row.addView(icon, iLp);
 
             TextView tv = new TextView(context);
-            tv.setText(opt);
+            tv.setText(IgStr.translateUiText(opt));
             tv.setTextColor(sel ? InstagramPreferenceStyle.accentColor() : InstagramPreferenceStyle.primaryTextColor());
             tv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14.5f);
             row.addView(tv, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
@@ -524,7 +524,7 @@ public final class InitialFeaturePreference extends Preference {
 
             TextView resetChip = new TextView(ctx);
             resetChip.setTag(TAG_RESET_CHIP);
-            resetChip.setText("Reset");
+            resetChip.setText(IgStr.translateUiText("Reset"));
             resetChip.setTextColor(InstagramPreferenceStyle.accentColor());
             resetChip.setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f);
             resetChip.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
