@@ -161,7 +161,6 @@ public final class IgStr {
             case "SETTINGS": return "الإعدادات";
             case "FEATURES": return "الميزات";
             case "Restart App": return "إعادة تشغيل التطبيق";
-            case "Developer Options": return "خيارات المطوّر";
             default: return text;
         }
     }
