@@ -114,7 +114,7 @@ public final class IgStr {
     public static String translateUiText(String text) {
         if (text == null || text.isEmpty()) return text;
         String lang = getAppUiLanguageName();
-        if (lang == null || !lang.toLowerCase(Locale.ROOT).startsWith("arabic")) return text;
+        if (lang == null || !lang.toLowerCase(Locale.ROOT).startsWith("arabic")) return L10n.t(text);
         switch (text) {
             case "InstaRex Settings": return "إعدادات InstaRex";
             case "4-Tier InstaRex Translator Engine Active": return "محرك الترجمة InstaRex بأربع طبقات نشط";
@@ -652,7 +652,7 @@ public final class IgStr {
             case "NUMERIC & QUALITY OVERRIDES": return "تعديلات القيم الرقمية والجودة";
             case "SEARCH, FILTER & PRESETS (72 FLAGS)": return "البحث والتصفية والإعدادات المسبقة (72 خيارًا)";
             case " (System, iOS 17.4/18.4/26.4, JoyPixels, Twemoji, Custom)": return " (النظام، iOS 17.4/18.4/26.4، JoyPixels، Twemoji، مخصص)";
-            default: return text;
+            default: return L10n.t(text);
         }
     }
 
