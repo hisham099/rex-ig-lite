@@ -672,7 +672,7 @@ public final class RexDialogs {
                 row.addView(radio, rLp);
 
                 TextView label = new TextView(hostCtx);
-                label.setText(lang);
+                label.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText(lang));
                 label.setTextColor(selected ? InstagramPreferenceStyle.accentColor() : TEXT_PRIMARY);
                 label.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f);
                 if (selected) label.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
@@ -683,7 +683,7 @@ public final class RexDialogs {
                     app.morphe.extension.instagram.utils.IgStr.setAppUiLanguageName(lang);
                     IgStr.refreshLocale();
                     IgStr.applyLocaleToContext(hostCtx);
-                    Utils.showToastShort("Language & Translator set to " + lang);
+                    Utils.showToastShort(String.format(app.morphe.extension.instagram.utils.IgStr.translateUiText("Language & Translator set to %s"), app.morphe.extension.instagram.utils.IgStr.translateUiText(lang)));
                     dialog.dismiss();
                     Activity act = resolveActivity(hostCtx);
                     if (act != null && !act.isFinishing()) {
@@ -1065,7 +1065,7 @@ public final class RexDialogs {
         }
 
         TextView header = new TextView(context);
-        header.setText(titleText);
+        header.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText(titleText));
         header.setTextColor(TEXT_PRIMARY);
         header.setTextSize(TypedValue.COMPLEX_UNIT_SP, 19.5f);
         header.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
@@ -1082,7 +1082,7 @@ public final class RexDialogs {
         footer.setPadding(0, RexVectorIcons.dp(context, 10), 0, 0);
 
         TextView close = new TextView(context);
-        close.setText("Close");
+        close.setText(app.morphe.extension.instagram.utils.IgStr.translateUiText("Close"));
         close.setTextColor(InstagramPreferenceStyle.accentColor());
         close.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14.5f);
         close.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD));
