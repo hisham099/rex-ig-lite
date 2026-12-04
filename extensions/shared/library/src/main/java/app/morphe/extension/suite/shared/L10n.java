@@ -760,6 +760,13 @@ public final class L10n {
                 foundTag = "en";
                 break;
             }
+            // Arabic's curated strings live in arabic(); register the locale here too
+            // so plural rules and number formatting use Arabic rather than English.
+            if (tag.equals("ar") || tag.startsWith("ar-r")) {
+                found = Collections.emptyMap();
+                foundTag = tag;
+                break;
+            }
             found = L10nTranslations.of(tag);
             if (found != null) {
                 foundTag = tag;
