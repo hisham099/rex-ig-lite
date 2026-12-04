@@ -17,6 +17,7 @@ import java.util.concurrent.ConcurrentHashMap;
 
 import app.morphe.extension.rex.sharedPreference.SharedPref;
 import app.morphe.extension.shared.Utils;
+import app.morphe.extension.suite.shared.L10n;
 
 public final class IgStr {
 
@@ -72,6 +73,9 @@ public final class IgStr {
         cachedLangKey = null;
         try {
             Locale target = resolveSelectedLocale();
+            // Keep the shared extension strings on the language chosen in InstaRex,
+            // even when Instagram's Application context keeps a different locale.
+            L10n.setLocaleOverride(target);
             Locale.setDefault(target);
             Context base = baseContext();
             if (base != null) {
