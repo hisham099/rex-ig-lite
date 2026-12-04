@@ -56,6 +56,15 @@ public final class L10n {
 
     private static volatile Table cached;
 
+    /** Explicit UI-language selection made by the extension settings, independent of Instagram's app locale. */
+    private static volatile Locale localeOverride;
+
+    /** Set the extension's selected text locale; null restores the host application's locale. */
+    public static void setLocaleOverride(Locale locale) {
+        localeOverride = locale;
+        cached = null;
+    }
+
     /** The tag of the accented pseudo-locale, en-XA, the way {@link #tags} writes it. */
     static final String ACCENTED = "en-rxa";
 
@@ -371,6 +380,10 @@ public final class L10n {
      * and a title built from the application came out in two languages on one screen.
      */
     private static List<Locale> locales(Context context) {
+        Locale override = localeOverride;
+        if (override != null) {
+            return Collections.singletonList(override);
+        }
         try {
             Context application = context == null ? null : context.getApplicationContext();
             Context source = application != null ? application : context;
