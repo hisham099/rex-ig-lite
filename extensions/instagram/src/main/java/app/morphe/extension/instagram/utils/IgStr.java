@@ -89,6 +89,8 @@ public final class IgStr {
         if (ctx == null) return null;
         try {
             Locale target = resolveSelectedLocale();
+            // Re-apply the persisted InstaRex language whenever a settings context is built.
+            L10n.setLocaleOverride(target);
             Locale.setDefault(target);
             Resources res = ctx.getResources();
             if (res != null) {
