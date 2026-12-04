@@ -160,6 +160,7 @@ public final class IgStr {
             case "by xboyrex • About, Updates (.mpp / OTA), Changelogs & Backup/Restore": return "بواسطة xboyrex • نبذة وتحديثات (.mpp / OTA) وسجل التغييرات والنسخ الاحتياطي والاستعادة";
             case "Cancel": return "إلغاء";
             case "Select Language": return "اختيار اللغة";
+            case "Language & Translator set to %s": return "تم ضبط اللغة والمترجم على %s";
             case "Translators": return "المترجمون";
             case "Quick Access": return "الوصول السريع";
             case "SETTINGS": return "الإعدادات";
