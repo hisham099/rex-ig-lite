@@ -461,6 +461,7 @@ public final class L10n {
             case "Ghost Mode: (Disabled)": return "وضع التخفي: (معطّل)";
             case "DND Mode: (Disabled)": return "وضع عدم الإزعاج: (معطّل)";
             case "Select Language": return "اختيار اللغة";
+            case "Language & Translator set to %s": return "تم ضبط اللغة والمترجم على %s";
             case "Cancel": return "إلغاء";
             case "Translators": return "المترجمون";
             case "Hide Suggested Content": return "إخفاء المحتوى المقترح";
